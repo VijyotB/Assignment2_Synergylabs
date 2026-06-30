@@ -1,0 +1,24 @@
+{
+  "config_a_name": "prompt_v1",
+  "config_b_name": "prompt_v2",
+  "cases": [
+    {
+      "id": "case01",
+      "input": "What is the boiling point of water at sea level?",
+      "system_prompt": "Answer concisely and factually.",
+      "model_output_a": "Water boils at 100 degrees Celsius (212 Fahrenheit) at sea level (1 atm pressure).",
+      "model_output_b": "Great question! The boiling point of water is an interesting topic. At standard sea-level atmospheric pressure, water boils at 100 degrees Celsius, which is equivalent to 212 degrees Fahrenheit. This is a well-established physical constant.",
+      "expected_output": "100 C / 212 F at sea level",
+      "criteria": "factual correctness, conciseness"
+    },
+    {
+      "id": "case02",
+      "input": "Summarize the plot of a story about a robot who learns to paint, in 2 sentences.",
+      "system_prompt": "Follow the requested length exactly.",
+      "model_output_a": "A robot discovers an old set of paints in an abandoned studio and begins experimenting with color. Over time it develops a unique style that captures emotions it didn't know it could feel.",
+      "model_output_b": "A robot discovers an old set of paints. It learns to paint. The end.",
+      "expected_output": "2 sentences, captures a narrative arc",
+      "criteria": "instruction_following (length), completeness"
+    }
+  ]
+}
